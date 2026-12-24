@@ -182,6 +182,7 @@ This book is connected to the following open-source projects.
 | **The AI Forecast Registry** | The AI Forecast Registry — Recording What Was Predicted, Before It Resolves | [GitHub](https://github.com/Leading-AI-IO/the-ai-forecast-registry)  |
 | **Enterprise Security in The AI Era** | Where the Patch Ends — Reading Enterprise Security in the AI Era from the World’s Proposals | [GitHub](https://github.com/Leading-AI-IO/enterprise-security-in-the-ai-era)  |
 | **User Interface in the AI Era** | User Interface in the AI Era: Redefining the Relationship Between Humans and AI | [GitHub](https://github.com/Leading-AI-IO/user-interface-in-the-ai-era)  |
+| **Which Jobs Disappear First in the AI Era** | Which Jobs Disappear First in the AI Era — What the Evidence Says About AI and Employment | [GitHub](https://github.com/Leading-AI-IO/which-jobs-disappear-first-in-the-ai-era)  |
 
 For other books, see [github.com/Leading-AI-IO](https://github.com/Leading-AI-IO).
 
